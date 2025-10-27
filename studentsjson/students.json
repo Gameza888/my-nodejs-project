@@ -1,0 +1,32 @@
+[
+  {
+    "student_id": "665021001201",
+    "name": "Mint",
+    "age": "20",
+    "major": "Computer Science",
+    "year": "2",
+    "gpa": "3.65",
+    "email": "mint.cs@example.com",
+    "address": "Bangkok, Thailand"
+  },
+  {
+    "student_id": "665021001214",
+    "name": "Best",
+    "age": "21",
+    "major": "Information Technology",
+    "year": "3",
+    "gpa": "3.42",
+    "email": "best.it@example.com",
+    "address": "Chiang Mai, Thailand"
+  },
+  {
+    "student_id": "665021001233",
+    "name": "Nina",
+    "age": "22",
+    "major": "Software Engineering",
+    "year": "4",
+    "gpa": "3.85",
+    "email": "nina.se@example.com",
+    "address": "Khon Kaen, Thailand"
+  }
+]

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Flag Project</title>
+  <style>
+    /* Write your CSS Code here */
+
+body { 
+  margin: 0; 
+  background: #000; 
+  font-family: "Times New Roman", Georgia, serif;
+}
+
+body > div {
+  width: 900px;
+  height: 600px;
+  margin: 16px auto;
+  background: #CE1126;            /* red */
+  border: 10px solid #fff;        /* กรอบขาวด้านใน */
+  outline: 5px solid #000;        /* กรอบดำด้านนอก */
+  position: relative;
+}
+
+body > div > p:first-of-type {
+  color: #fff;
+  text-align: center;
+  font-size: 64px;
+  margin: 8px 0 0;
+}
+
+body > div > div {
+  position: absolute;
+  left: 0;
+  top: 20%;                       
+  width: 100%;
+  height: 60%;
+  background: #002868;            
+  display: flex;                   
+  justify-content: center;
+  align-items: center;
+}
+
+body > div > div > div {
+  width: 200px;
+  height: 200px;
+  background: #fff;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+}
+
+body > div > div > div > p {
+  margin: 0;
+  color: #000;
+  font-size: 48px;
+  line-height: 1.1;
+  text-align: center;
+}
+
+body > div > div > div > p:first-child { margin-bottom: 6px; }
+  </style>
+</head>
+
+<!-- 
+  IMPORTANT! Do not change any HTML
+Don't add any classes/ids/elements 
+Use what you know about combining selectors 
+and CSS specificity instead.
+Hint 1: The flag is 900px by 600px and the circle is 200px by 200px.
+Hint 2: You can use CSS inspection to get the colors from
+https://appbrewery.github.io/flag-of-laos/
+-->
+
+<body>
+  <div class="flag">
+    <p>The Flag</p>
+    <div>
+      <div>
+        <p>of Laos</p>
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>
